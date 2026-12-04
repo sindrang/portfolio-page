@@ -61,6 +61,11 @@ const router = createRouter({
       component: () => import('../views/LinksHubView.vue'),
     },
     {
+      path: '/doro-soul-food-mac-and-cheese',
+      name: 'doro-soul-food-mac-and-cheese',
+      component: () => import('../views/DoroSoulFoodMacAndCheeseView.vue'),
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'Not Found',
       component: NotFoundView,

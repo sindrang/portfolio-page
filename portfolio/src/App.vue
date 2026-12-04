@@ -4,6 +4,9 @@ import { computed, ref } from 'vue'
 
 const route = useRoute()
 const isLinksHub = computed(() => route.name === 'links')
+const isStandalone = computed(
+  () => route.name === 'links' || route.name === 'doro-soul-food-mac-and-cheese',
+)
 
 const tabs: string[] = [] //['Engineering', 'Sewing']
 const menuOpen = ref(false)
@@ -18,8 +21,8 @@ const toggleMenu = () => {
 </script>
 
 <template>
-  <div :class="isLinksHub ? 'min-h-screen flex flex-col' : 'h-screen'">
-    <nav v-if="!isLinksHub" class="bg-pale-orange border-gray-200 relative z-50">
+  <div :class="isStandalone ? 'min-h-screen flex flex-col' : 'h-screen'">
+    <nav v-if="!isStandalone" class="bg-pale-orange border-gray-200 relative z-50">
       <div
         class="py-4 px-5 w-full max-w-screen-xl flex flex-wrap items-center justify-between md:mx-auto md:pt-5"
       >
@@ -128,13 +131,15 @@ const toggleMenu = () => {
       :class="
         isLinksHub
           ? 'flex-1 flex flex-col bg-pale-orange min-h-0'
-          : 'block h-4/5 bg-pale-orange min-h-max'
+          : isStandalone
+            ? 'h-screen'
+            : 'block h-4/5 bg-pale-orange min-h-max'
       "
     >
       <RouterView />
     </div>
 
-    <footer v-if="!isLinksHub" class="flex bg-pale-orange shadow-sm m-0 h-1/12 py-4 px-20">
+    <footer v-if="!isStandalone" class="flex bg-pale-orange shadow-sm m-0 h-1/12 py-4 px-20">
       <div class="w-full justify-right">
         <ul class="flex justify-center space-x-4">
           <!-- <li>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#241b16">
+<title>Doro Soul Food Mac and Cheese</title>
+<style>
+:root{--ink:#241b16;--muted:#74675e;--cream:#fbf6ed;--paper:#fffdf8;--red:#a83d25;--gold:#d49b45;--line:#e9dfd1;--green:#526b4d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+button,input{font:inherit}.wrap{max-width:1080px;margin:auto;padding:0 24px}
+.hero{background:var(--ink);color:#fff8ed;padding:62px 0 54px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff20;border-radius:50%;right:-80px;top:-190px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+.eyebrow{font:700 11px/1.2 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e4b96e}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-.045em;max-width:720px;margin:18px 0}
+.intro{font-size:18px;color:#e4d8c8;max-width:580px;margin:18px 0 28px}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e9c98e}
+.hero-meta span:before{content:"✦";color:var(--gold);margin-right:8px}
+main{padding:44px 0 80px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.progress-wrap{flex:1;min-width:200px}.progress-label{display:flex;justify-content:space-between;font:12px Arial,sans-serif;color:var(--muted);margin-bottom:8px}.track{height:7px;background:#e8ddce;border-radius:9px;overflow:hidden}.fill{height:100%;width:0;background:var(--green);transition:width .2s}
+.actions{display:flex;gap:8px;flex-wrap:wrap}button{cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 14px;border-radius:5px;font:600 12px Arial,sans-serif}button:hover{border-color:var(--red)}button.primary{background:var(--red);border-color:var(--red);color:white}
+.layout{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.5fr);gap:44px;align-items:start}
+h2{font-size:30px;letter-spacing:-.03em;margin:0 0 6px}.sub{color:var(--muted);font-size:14px;margin:0 0 22px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:25px;border-radius:8px}.panel+.panel{margin-top:18px}
+.scale-row{display:flex;justify-content:space-between;align-items:center;margin:15px 0 20px;font:13px Arial,sans-serif}.scale-controls{display:flex;align-items:center;gap:10px}.scale-controls button{padding:5px 11px}.scale-value{font-weight:700;min-width:38px;text-align:center}
+.ingredient-list{list-style:none;padding:0;margin:0}.ingredient{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-bottom:1px solid #f0e9df;font-size:15px}.ingredient:last-child{border:0}.ingredient input{appearance:none;flex:none;width:18px;height:18px;border:1.5px solid #b9aa98;border-radius:4px;margin:3px 0 0;cursor:pointer}.ingredient input:checked{background:var(--green);border-color:var(--green)}.ingredient input:checked:after{content:"✓";display:block;color:white;font: bold 13px Arial;text-align:center;line-height:16px}.ingredient.checked span{text-decoration:line-through;color:#968a7e}
+.ingredient strong{font-weight:700}.step{display:grid;grid-template-columns:42px 1fr;gap:15px;padding:20px 0;border-bottom:1px solid var(--line)}.step:last-child{border:0}.step-num{width:36px;height:36px;border-radius:50%;background:#f0e6d8;color:var(--red);display:grid;place-items:center;font:700 13px Arial,sans-serif}.step.done .step-num{background:var(--green);color:white}.step p{margin:0;font-size:16px}.step .step-check{display:flex;align-items:center;gap:8px;margin-top:10px;color:var(--muted);font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;cursor:pointer}.step-check input{accent-color:var(--green)}
+.note{margin-top:22px;padding:16px 18px;background:#f4ead9;border-left:3px solid var(--gold);font-size:14px}.note strong{display:block;margin-bottom:4px}
+.timer{display:flex;align-items:center;justify-content:space-between;gap:12px}.timer-time{font:700 27px Arial,sans-serif;font-variant-numeric:tabular-nums}.timer-controls{display:flex;gap:6px}
+footer{background:#241b16;color:#d8cabb;padding:24px 0;font:12px Arial,sans-serif;text-align:center}
+@media(max-width:760px){.hero{padding:48px 0 42px}.layout{grid-template-columns:1fr;gap:28px}.wrap{padding:0 18px}.panel{padding:20px}main{padding-top:28px}.toolbar{align-items:stretch}.actions{width:100%}.actions button{flex:1}}
+@media print{body{background:white}.hero{background:white;color:black;padding:20px 0}.intro,.hero-meta,.toolbar,.actions,.step-check,.timer-controls,footer{display:none!important}.layout{display:block}.panel{break-inside:avoid;border:0;padding:0}.step{break-inside:avoid}.ingredient input{appearance:auto}.wrap{max-width:none;padding:0 12px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">A Doro Soul Food recipe</div>
+  <h1>Mac<br>and Cheese.</h1>
+  <p class="intro">Creamy, berbere-spiced comfort with niter kibbeh, a rich cheese sauce, and a crunchy breadcrumb finish.</p>
+  <div class="hero-meta"><span>Oven 350°F</span><span>Bake 20 minutes</span><span>Adjust the heat to taste</span></div>
+</div></header>
+<main class="wrap">
+  <div class="toolbar">
+    <div class="progress-wrap"><div class="progress-label"><span>YOUR COOKING PROGRESS</span><span id="progressText">0 of 11 steps</span></div><div class="track"><div class="fill" id="progressFill"></div></div></div>
+    <div class="actions"><button onclick="window.print()">Print recipe</button><button onclick="resetAll()">Reset checks</button></div>
+  </div>
+  <div class="layout">
+    <aside>
+      <div class="panel">
+        <h2>Ingredients</h2><p class="sub">Check items as you prep. Adjust the recipe quantity below.</p>
+        <div class="scale-row"><span>Recipe scale</span><div class="scale-controls"><button aria-label="Decrease recipe scale" onclick="changeScale(-0.25)">−</button><span class="scale-value" id="scaleValue">1×</span><button aria-label="Increase recipe scale" onclick="changeScale(0.25)">+</button></div></div>
+        <ul class="ingredient-list" id="ingredients">
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="16" data-unit="oz">16 oz</strong> macaroni pasta</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="4" data-unit="cups">4 cups</strong> whole milk</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="0.5" data-unit="cup">½ cup</strong> roughly chopped breadcrumbs</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="4" data-unit="oz">4 oz</strong> niter kibbeh, cold</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="3" data-unit="tbsp">3 tbsp</strong> berbere, adjust for spice level</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="1" data-unit="large">1 large</strong> onion, grated</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="2" data-unit="jalapeños">2 jalapeños</strong>, very finely diced</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="2" data-unit="cloves">2 cloves</strong> garlic, mashed</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="1" data-unit="tsp">1 tsp</strong> ginger, mashed</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="2" data-unit="tbsp">2 tbsp</strong> all-purpose flour</span></li>
+          <li class="ingredient"><input type="checkbox"><span><strong data-base="20" data-unit="oz" data-range="16–24">16–24 oz</strong> cheese of your choice, freshly grated (not pre-grated)</span></li>
+          <li class="ingredient"><input type="checkbox"><span>Salt, to taste</span></li>
+        </ul>
+        <div class="note"><strong>Cheese suggestion</strong>Try half Gouda and half sharp cheddar, with a little mozzarella for the topping.</div>
+      </div>
+      <div class="panel">
+        <h2>Bake timer</h2><p class="sub">Start when the dish goes into the oven.</p>
+        <div class="timer"><div class="timer-time" id="timerDisplay">20:00</div><div class="timer-controls"><button onclick="startTimer()" class="primary" id="timerButton">Start</button><button onclick="resetTimer()">Reset</button></div></div>
+      </div>
+    </aside>
+    <section>
+      <h2>Method</h2><p class="sub">Work through each step and tick it off as you go.</p>
+      <div id="steps">
+        <article class="step"><div class="step-num">01</div><div><p>In a large pot, combine the milk, 4 cups of water, and 1–2 teaspoons of salt. Bring to a light simmer over low heat, stirring frequently.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">02</div><div><p>Add the pasta. Keep the heat low and stir frequently so the milk doesn't burn and the pasta doesn't stick. When the pasta is done, taste the cooking liquid. If it still tastes like milk, reserve 4 cups of it, then drain the pasta. Set both aside and let the reserved milk cool to refrigerator temperature.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">03</div><div><p>While the milk cools, dry-fry the onion and jalapeño in a pan over medium heat, without oil. Cook out as much moisture as possible. When the onion begins to brown, add the ginger and garlic and fry until fragrant. Turn off the heat, add 1 oz of niter kibbeh and 2½ tablespoons of berbere, and mix well. Set aside.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">04</div><div><p>In a separate bowl, combine the remaining berbere with the breadcrumbs. Add ½ oz of niter kibbeh and stir until the mixture is clumpy.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">05</div><div><p>Preheat the oven to <strong>350°F (175°C)</strong>.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">06</div><div><p>Make the roux: melt the remaining niter kibbeh in a pan. Add the flour and mix until evenly combined. Cook until it no longer smells raw and is bubbling slightly.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">07</div><div><p>Turn the roux into béchamel. Add the chilled pasta milk in ¼-cup increments, whisking continuously. Stop when all the milk is incorporated and the sauce is creamy but still pourable. Turn off the heat, add the onion mixture, and stir until uniform.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">08</div><div><p>Make the mornay sauce: place ¾ of the grated cheese in a casserole dish. Pour the hot béchamel over it and whisk until the cheese is fully melted.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">09</div><div><p>Add the pasta to the mornay sauce and stir until evenly coated. Season with salt and additional berbere to taste. Top with the remaining cheese.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">10</div><div><p>Bake for <strong>20 minutes</strong>, or until the cheese on top is melted to your liking.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+        <article class="step"><div class="step-num">11</div><div><p>Finish with the breadcrumb mixture. Serve hot.</p><label class="step-check"><input type="checkbox"> Mark complete</label></div></article>
+      </div>
+      <div class="note"><strong>A couple of helpful reminders</strong>Grate your own cheese for the smoothest melt. Let the reserved pasta milk cool fully before whisking it into the roux. The berbere amount is adjustable—taste and build the heat gradually.</div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">Doro Soul Food Mac and Cheese · Made to be cooked, shared, and enjoyed.</div></footer>
+<script>
+const checks=[...document.querySelectorAll('#ingredients input, #steps input')];
+function updateProgress(){const done=[...document.querySelectorAll('#steps input')].filter(x=>x.checked).length;document.getElementById('progressText').textContent=`${done} of 11 steps`;document.getElementById('progressFill').style.width=`${done/11*100}%`;document.querySelectorAll('.step').forEach((s,i)=>s.classList.toggle('done',document.querySelectorAll('#steps input')[i].checked));document.querySelectorAll('.ingredient').forEach(li=>li.classList.toggle('checked',li.querySelector('input').checked))}
+checks.forEach(x=>x.addEventListener('change',updateProgress));
+function resetAll(){checks.forEach(x=>x.checked=false);updateProgress()}
+let scale=1;
+function fmt(n){if(Math.abs(n-Math.round(n))<.001)return String(Math.round(n));if(Math.abs(n*2-Math.round(n*2))<.001){let whole=Math.floor(n),frac=n-whole;return (whole?whole+' ':'')+(frac>.75?'¾':frac>.4?'½':'¼')}return Number(n.toFixed(2)).toString()}
+function changeScale(delta){scale=Math.min(3,Math.max(.25,Math.round((scale+delta)*4)/4));document.getElementById('scaleValue').textContent=scale+'×';document.querySelectorAll('[data-base]').forEach(el=>{let base=Number(el.dataset.base),unit=el.dataset.unit;let value=fmt(base*scale);if(el.dataset.range){let lo=16*scale,hi=24*scale;el.textContent=`${fmt(lo)}–${fmt(hi)} oz`}else el.textContent=value+' '+unit});}
+let remaining=1200,interval=null;
+function paintTimer(){let m=Math.floor(remaining/60),s=remaining%60;document.getElementById('timerDisplay').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function startTimer(){if(interval){clearInterval(interval);interval=null;document.getElementById('timerButton').textContent='Resume';return}if(remaining<=0)return;document.getElementById('timerButton').textContent='Pause';interval=setInterval(()=>{remaining--;paintTimer();if(remaining<=0){clearInterval(interval);interval=null;document.getElementById('timerButton').textContent='Done';document.getElementById('timerDisplay').textContent='00:00';document.title='Bake timer finished!'}},1000)}
+function resetTimer(){clearInterval(interval);interval=null;remaining=1200;paintTimer();document.getElementById('timerButton').textContent='Start';document.title='Doro Soul Food Mac and Cheese'}
+updateProgress();
+</script>
+</body>
+</html>
